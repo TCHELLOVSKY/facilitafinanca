@@ -1,4 +1,4 @@
-const CACHE_NAME = 'facilitafinanca-pwa-v10';
+const CACHE_NAME = 'facilitafinanca-pwa-v11';
 const APP_FILES = ['/', '/index.html', '/manifest.webmanifest', '/icon.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)));
